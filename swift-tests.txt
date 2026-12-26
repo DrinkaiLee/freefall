@@ -1,0 +1,93 @@
+[main with the regression test added]
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite FrameGateDriftTests started.
+◇ Test smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 100, height → 128, points → [(1, 0)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 320, height → 180, points → [(3, 5)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 320, height → 180, points → [(319, 179)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 100, height → 128, points → [(1, 0), (98, 126)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 1, height → 1, points → [(0, 0)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+✘ Test smallCropRectsContainChangedPixels(width:height:points:) recorded an issue with 3 arguments width → 320, height → 180, points → [(3, 5)] at FrameGateDriftTests.swift:181:13: Expectation failed: contains(box, p)
+↳ Missing pixel (3, 5) in [2, 4, 1, 1]
+↳ contains(box, p) → false
+↳   box → ()
+↳   p → [2, 4, 1, 1]
+✘ Test smallCropRectsContainChangedPixels(width:height:points:) recorded an issue with 3 arguments width → 100, height → 128, points → [(1, 0)] at FrameGateDriftTests.swift:181:13: Expectation failed: contains(box, p)
+↳ Missing pixel (1, 0) in [1, 0, 0, 0]
+↳ contains(box, p) → false
+↳   box → ()
+↳   p → [1, 0, 0, 0]
+✘ Test smallCropRectsContainChangedPixels(width:height:points:) recorded an issue with 3 arguments width → 100, height → 128, points → [(1, 0)] at FrameGateDriftTests.swift:182:13: Expectation failed: runs.contains { contains($0, p) }
+↳ Missing pixel (1, 0) in [[1, 0, 0, 0]]
+↳ runs.contains { contains($0, p) } → false
+✘ Test smallCropRectsContainChangedPixels(width:height:points:) recorded an issue with 3 arguments width → 320, height → 180, points → [(3, 5)] at FrameGateDriftTests.swift:182:13: Expectation failed: runs.contains { contains($0, p) }
+↳ Missing pixel (3, 5) in [[2, 4, 1, 1]]
+↳ runs.contains { contains($0, p) } → false
+✘ Test smallCropRectsContainChangedPixels(width:height:points:) recorded an issue with 3 arguments width → 100, height → 128, points → [(1, 0), (98, 126)] at FrameGateDriftTests.swift:182:13: Expectation failed: runs.contains { contains($0, p) }
+↳ Missing pixel (1, 0) in [[1, 0, 0, 0], [98, 125, 0, 2]]
+↳ runs.contains { contains($0, p) } → false
+✘ Test smallCropRectsContainChangedPixels(width:height:points:) recorded an issue with 3 arguments width → 100, height → 128, points → [(1, 0), (98, 126)] at FrameGateDriftTests.swift:181:13: Expectation failed: contains(box, p)
+↳ Missing pixel (98, 126) in [1, 0, 97, 127]
+↳ contains(box, p) → false
+↳   box → ()
+↳   p → [1, 0, 97, 127]
+✘ Test smallCropRectsContainChangedPixels(width:height:points:) recorded an issue with 3 arguments width → 100, height → 128, points → [(1, 0), (98, 126)] at FrameGateDriftTests.swift:182:13: Expectation failed: runs.contains { contains($0, p) }
+↳ Missing pixel (98, 126) in [[1, 0, 0, 0], [98, 125, 0, 2]]
+↳ runs.contains { contains($0, p) } → false
+✘ Test smallCropRectsContainChangedPixels(width:height:points:) with 5 test cases failed after 0.023 seconds with 7 issues.
+✘ Suite FrameGateDriftTests failed after 0.023 seconds with 7 issues.
+✘ Test run with 1 test in 1 suite failed after 0.023 seconds with 7 issues.
+Note: Some test targets reported failures:
+  - FreefallClientTests (Swift Testing)
+
+[patched checkout, same test]
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite FrameGateDriftTests started.
+◇ Test smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 100, height → 128, points → [(1, 0)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 1, height → 1, points → [(0, 0)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 100, height → 128, points → [(1, 0), (98, 126)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 320, height → 180, points → [(3, 5)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 320, height → 180, points → [(319, 179)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+✔ Test smallCropRectsContainChangedPixels(width:height:points:) with 5 test cases passed after 0.021 seconds.
+✔ Suite FrameGateDriftTests passed after 0.021 seconds.
+✔ Test run with 1 test in 1 suite passed after 0.021 seconds.
+
+[patched checkout, FrameGateDriftTests]
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite FrameGateDriftTests started.
+◇ Test scatteredChangesFallBackAndResetForTheNextFrame() started.
+◇ Test reportsSeparateChangesSeparately() started.
+◇ Test scrollingPastIdenticalControlsStillInvalidatesTheOldTarget() started.
+◇ Test smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test reportsGradualChangesAgainstTheLastChangedFrame() started.
+◇ Test aChangeElsewhereDoesNotHideASlowFade() started.
+◇ Test returningToAnIdenticalGridKeepsTheUnreportedRange() started.
+◇ Test maskingTheCenterOverridesDistantChanges() started.
+◇ Test aReversalBetweenReportedFramesMakesTheTargetStale() started.
+◇ Test case passing 3 arguments width → 100, height → 128, points → [(1, 0)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test aChangeLostDuringAPrivacyHoldSurvivesTheNextHeartbeat() started.
+◇ Test movingAFieldWithoutChangingItsCountInvalidatesTheOldFrameOnce() started.
+◇ Test case passing 3 arguments width → 320, height → 180, points → [(319, 179)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 320, height → 180, points → [(3, 5)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 1, height → 1, points → [(0, 0)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+◇ Test case passing 3 arguments width → 100, height → 128, points → [(1, 0), (98, 126)] to smallCropRectsContainChangedPixels(width:height:points:) started.
+✔ Test reportsSeparateChangesSeparately() passed after 0.063 seconds.
+✔ Test scrollingPastIdenticalControlsStillInvalidatesTheOldTarget() passed after 0.063 seconds.
+✔ Test returningToAnIdenticalGridKeepsTheUnreportedRange() passed after 0.063 seconds.
+✔ Test aChangeElsewhereDoesNotHideASlowFade() passed after 0.063 seconds.
+✔ Test reportsGradualChangesAgainstTheLastChangedFrame() passed after 0.063 seconds.
+✔ Test aReversalBetweenReportedFramesMakesTheTargetStale() passed after 0.067 seconds.
+✔ Test scatteredChangesFallBackAndResetForTheNextFrame() passed after 0.070 seconds.
+✔ Test smallCropRectsContainChangedPixels(width:height:points:) with 5 test cases passed after 0.074 seconds.
+✔ Test movingAFieldWithoutChangingItsCountInvalidatesTheOldFrameOnce() passed after 0.138 seconds.
+✔ Test aChangeLostDuringAPrivacyHoldSurvivesTheNextHeartbeat() passed after 0.151 seconds.
+✔ Test maskingTheCenterOverridesDistantChanges() passed after 0.155 seconds.
+✔ Suite FrameGateDriftTests passed after 0.156 seconds.
+✔ Test run with 11 tests in 1 suite passed after 0.156 seconds.

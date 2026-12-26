@@ -1,0 +1,24 @@
+Freefall   /   FrameGate   /   Small crop regression
+macOS 27.3  |  Apple M5  |  Swift 6.4.4  |  synthetic BGRA
+Each changed pixel must be in the outer box and a run. Dimensions are in pixels.
+
+MAIN  855d3ee  +  regression test
+FAIL  100x128  [(1, 0)]  box [1, 0, 0, 0]  runs [[1, 0, 0, 0]]
+FAIL  320x180  [(3, 5)]  box [2, 4, 1, 1]  runs [[2, 4, 1, 1]]
+PASS  1x1  [(0, 0)]  box [0, 0, 1, 1]  runs [[0, 0, 1, 1]]
+PASS  320x180  [(319, 179)]  box [318, 178, 2, 2]  runs [[318, 178, 2, 2]]
+FAIL  100x128  [(1, 0), (98, 126)]  box [1, 0, 97, 127]  runs [[1, 0, 0, 0], [98, 125, 0, 2]]
+$ app/scripts/test.sh -j 3 --skip-build --filter smallCropRectsContainChangedPixels
+smallCropRectsContainChangedPixels with 5 test cases failed after 0.023 seconds with 7 issues.
+
+PATCH  same test  +  corrected right and bottom edges
+PASS  100x128  [(1, 0)]  box [1, 0, 1, 1]  runs [[1, 0, 1, 1]]
+PASS  320x180  [(3, 5)]  box [2, 4, 2, 2]  runs [[2, 4, 2, 2]]
+PASS  1x1  [(0, 0)]  box [0, 0, 1, 1]  runs [[0, 0, 1, 1]]
+PASS  320x180  [(319, 179)]  box [318, 178, 2, 2]  runs [[318, 178, 2, 2]]
+PASS  100x128  [(1, 0), (98, 126)]  box [1, 0, 98, 127]  runs [[1, 0, 1, 1], [98, 125, 1, 2]]
+$ app/scripts/test.sh -j 3 --skip-build --filter smallCropRectsContainChangedPixels
+smallCropRectsContainChangedPixels with 5 test cases passed after 0.021 seconds.
+
+$ app/scripts/test.sh -j 3 --skip-build --filter FrameGateDriftTests
+Test run with 11 tests in 1 suite passed after 0.156 seconds.
