@@ -1,0 +1,39 @@
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite CompanionTests started.
+◇ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) started.
+◇ Test case passing 1 argument json → "{"version":1,"tasks":[" to recordingATaskPreservesMemoryThisBuildCannotRead(_:) started.
+◇ Test case passing 1 argument json → "{"version":2,"tasks":[{"text":"old task","at":"2026-01-01T00:00:00Z"}],"preferences":[],"newField":true}" to recordingATaskPreservesMemoryThisBuildCannotRead(_:) started.
+✘ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) recorded an issue with 1 argument json → "{"version":2,"tasks":[{"text":"old task","at":"2026-01-01T00:00:00Z"}],"preferences":[],"newField":true}" at CompanionTests.swift:211:9: Expectation failed: m.context().isEmpty
+↳ m.context().isEmpty → false
+↳   m.context() → "Recent tasks (newest first): old task"
+↳   isEmpty → false
+✘ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) recorded an issue with 1 argument json → "{"version":2,"tasks":[{"text":"old task","at":"2026-01-01T00:00:00Z"}],"preferences":[],"newField":true}" at CompanionTests.swift:212:9: Expectation failed: m.load().isEmpty
+↳ m.load().isEmpty → false
+↳   m.load() → Contents(version: 2, tasks: [FreefallCore.MemoryStore.Entry(text: "old task", at: 2026-01-01 00:00:00 +0000)], preferences: [])
+↳     version → 2
+↳     tasks → [FreefallCore.MemoryStore.Entry(text: "old task", at: 2026-01-01 00:00:00 +0000)]
+↳     preferences → []
+↳   isEmpty → false
+✘ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) recorded an issue with 1 argument json → "{"version":1,"tasks":[" at CompanionTests.swift:214:9: Expectation failed: m.context().isEmpty
+↳ m.context().isEmpty → false
+↳   m.context() → "Stated preferences: I use Arc for work
+    Recent tasks (newest first): Remember that I use Arc for work"
+↳   isEmpty → false
+✘ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) recorded an issue with 1 argument json → "{"version":1,"tasks":[" at CompanionTests.swift:215:9: Expectation failed: try Data(contentsOf: url) == original
+↳ try Data(contentsOf: url) == original → false
+✘ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) recorded an issue with 1 argument json → "{"version":2,"tasks":[{"text":"old task","at":"2026-01-01T00:00:00Z"}],"preferences":[],"newField":true}" at CompanionTests.swift:214:9: Expectation failed: m.context().isEmpty
+↳ m.context().isEmpty → false
+↳   m.context() → "Stated preferences: I use Arc for work
+    Recent tasks (newest first): Remember that I use Arc for work | old task"
+↳   isEmpty → false
+✘ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) recorded an issue with 1 argument json → "{"version":2,"tasks":[{"text":"old task","at":"2026-01-01T00:00:00Z"}],"preferences":[],"newField":true}" at CompanionTests.swift:215:9: Expectation failed: try Data(contentsOf: url) == original
+↳ try Data(contentsOf: url) == original → false
+✘ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) with 2 test cases failed after 0.011 seconds with 6 issues.
+✘ Suite CompanionTests failed after 0.012 seconds with 6 issues.
+↳ /// Settings persistence, shortcut rules, microphone choice, answer text,
+↳ /// disclosure and the memory file. No microphone, no registered hotkeys.
+✘ Test run with 1 test in 1 suite failed after 0.012 seconds with 6 issues.
+Note: Some test targets reported failures:
+  - FreefallCoreTests (Swift Testing)

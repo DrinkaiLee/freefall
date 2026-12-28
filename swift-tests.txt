@@ -1,0 +1,43 @@
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite CompanionTests started.
+◇ Test memoryIsCappedAndSkipsSecrets() started.
+◇ Test escapeAndPlainKeysAreRefused() started.
+◇ Test movingUnreadableMemoryAsideAllowsAFreshStart() started.
+◇ Test shortcutsParseAndMapToCarbon() started.
+◇ Test defaultsKeepTheCurrentBehaviour() started.
+◇ Test systemShortcutsAreRefused() started.
+◇ Test memoryKeepsOnlyTasksTheUserStarted() started.
+◇ Test microphoneChoiceFallsBackToTheDefault() started.
+◇ Test unreadableOrUnsafeSavedSettingsFallBack() started.
+◇ Test statedPreferences() started.
+◇ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) started.
+◇ Test talkAndStopMustDiffer() started.
+◇ Test memoryRefusesAFolderOthersCanWrite() started.
+◇ Test theDefaultIsKeptWithAWarning() started.
+◇ Test insertTextIsOneSafeLine() started.
+◇ Test memoryWriteReadClearAndPermissions() started.
+◇ Test settingsRoundTrip() started.
+◇ Test case passing 1 argument json → "{"version":1,"tasks":[" to recordingATaskPreservesMemoryThisBuildCannotRead(_:) started.
+◇ Test case passing 1 argument json → "{"version":2,"tasks":[{"text":"old task","at":"2026-01-01T00:00:00Z"}],"preferences":[],"newField":true}" to recordingATaskPreservesMemoryThisBuildCannotRead(_:) started.
+✔ Test microphoneChoiceFallsBackToTheDefault() passed after 0.002 seconds.
+✔ Test statedPreferences() passed after 0.002 seconds.
+✔ Test shortcutsParseAndMapToCarbon() passed after 0.002 seconds.
+✔ Test memoryKeepsOnlyTasksTheUserStarted() passed after 0.002 seconds.
+✔ Test escapeAndPlainKeysAreRefused() passed after 0.002 seconds.
+✔ Test talkAndStopMustDiffer() passed after 0.002 seconds.
+✔ Test theDefaultIsKeptWithAWarning() passed after 0.002 seconds.
+✔ Test systemShortcutsAreRefused() passed after 0.002 seconds.
+✔ Test insertTextIsOneSafeLine() passed after 0.002 seconds.
+✔ Test memoryRefusesAFolderOthersCanWrite() passed after 0.004 seconds.
+✔ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) with 2 test cases passed after 0.004 seconds.
+✔ Test defaultsKeepTheCurrentBehaviour() passed after 0.005 seconds.
+✔ Test movingUnreadableMemoryAsideAllowsAFreshStart() passed after 0.005 seconds.
+✔ Test settingsRoundTrip() passed after 0.006 seconds.
+✔ Test unreadableOrUnsafeSavedSettingsFallBack() passed after 0.006 seconds.
+✔ Test memoryWriteReadClearAndPermissions() passed after 0.011 seconds.
+✔ Test memoryIsCappedAndSkipsSecrets() passed after 0.029 seconds.
+✔ Suite CompanionTests passed after 0.029 seconds.
+✔ Test run with 17 tests in 1 suite passed after 0.029 seconds.
+Exit 0 after 145.9s

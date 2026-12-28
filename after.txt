@@ -1,0 +1,10 @@
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite CompanionTests started.
+◇ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) started.
+◇ Test case passing 1 argument json → "{"version":1,"tasks":[" to recordingATaskPreservesMemoryThisBuildCannotRead(_:) started.
+◇ Test case passing 1 argument json → "{"version":2,"tasks":[{"text":"old task","at":"2026-01-01T00:00:00Z"}],"preferences":[],"newField":true}" to recordingATaskPreservesMemoryThisBuildCannotRead(_:) started.
+✔ Test recordingATaskPreservesMemoryThisBuildCannotRead(_:) with 2 test cases passed after 0.006 seconds.
+✔ Suite CompanionTests passed after 0.006 seconds.
+✔ Test run with 1 test in 1 suite passed after 0.006 seconds.

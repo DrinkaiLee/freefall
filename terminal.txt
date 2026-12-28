@@ -1,0 +1,29 @@
+Freefall # 2087   |   Terminal recording   |   macOS
+macOS 27.3 / Apple M5 / Swift 6.4.4
+$ bash compare.sh .
+Temporary, synthetic files only. No default memory store.
+Main 9c899c04a16f013cac4e5ec325580dcf4c4253e4
+FAIL  Truncated JSON
+  record preserved bytes = false, context empty = false
+  save refused = false, save preserved bytes = false
+  explicit clear and fresh write = true
+FAIL  Version 2 with an unknown field
+  record preserved bytes = false, context empty = false
+  save refused = false, save preserved bytes = false
+  newField retained = false
+  explicit clear and fresh write = true
+PASS  Version 1 saved the new task and retained the previous task
+
+Same sources and probe with the proposed Memory.swift
+PASS  Truncated JSON
+  record preserved bytes = true, context empty = true
+  save refused = true, save preserved bytes = true
+  explicit clear and fresh write = true
+PASS  Version 2 with an unknown field
+  record preserved bytes = true, context empty = true
+  save refused = true, save preserved bytes = true
+  newField retained = true
+  explicit clear and fresh write = true
+PASS  Version 1 saved the new task and retained the previous task
+$ app/scripts/test.sh -j 2 --skip-build --filter CompanionTests
+✔ Test run with 17 tests in 1 suite passed after 0.024 seconds.

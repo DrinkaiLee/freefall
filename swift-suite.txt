@@ -1,0 +1,13 @@
+$ app/scripts/test.sh -j 3 --skip-build
+Summary and skips from the three test products, with the Python dev environment installed
+✔ Test run with 401 tests in 44 suites passed after 2.488 seconds.
+➜ Test demoThenRealProviderThroughTheKeychain() skipped.
+➜ Test roundTripOnATestService() skipped.
+➜ Test aStoppedAppNeverStallsCapture() skipped.
+➜ Test whereDoISearchPointsAtTheSearchField() skipped.
+➜ Test anOpenPopoverIsTargetedFirst() skipped.
+➜ Test anOpenMenuIsTargetedFirst() skipped.
+✔ Test run with 551 tests in 59 suites passed after 8.891 seconds.
+✔ Test run with 195 tests in 12 suites passed after 5.393 seconds.
+Individual passed lines 1141, skipped lines 6
+Exit 0
