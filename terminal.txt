@@ -1,0 +1,17 @@
+Freefall # 2086   |   Terminal recording   |   macOS
+macOS 27.3 / Apple M5 / Swift 6.4.4
+The same dry-run ClientSession sends one event with no socket.
+Where was the payload encoded? The expected coding path is ["data"].
+
+BEFORE   main 9c899c04 + DirectPayloadTests
+$ app/scripts/test.sh -j 3 --skip-build --filter DirectPayloadTests
+↳   probe.paths → [[]]
+✘ Test run with 1 test in 1 suite failed after 0.032 seconds with 1 issue.
+
+AFTER    typed envelope + the same test
+$ app/scripts/test.sh -j 3 --skip-build --filter DirectPayloadTests
+✔ Test sendEncodesThePayloadOnceInsideData() passed after 0.033 seconds.
+✔ Test run with 1 test in 1 suite passed after 0.034 seconds.
+
+$ app/scripts/test.sh -j 3 --skip-build --filter typedEventsMatchTheDynamicWireFormat
+✔ Test run with 1 test in 1 suite passed after 0.002 seconds.

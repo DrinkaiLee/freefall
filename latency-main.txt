@@ -1,0 +1,134 @@
+$ bench_speed.py --loop --stt-ms 0 --jitter 0 --endpoint release:0 --ttft-ms 480 --decide-ms 177 --runs 20 --label lat-main
+brain from <checkout>/.scratch/ref-main/src/freefall
+loop-search 1: ok state=done endpoint=-39 feedback=-15 action=512 answer=None done=778 turns=1 frames=4 task=793.7 idle=64.4
+loop-search 2: ok state=done endpoint=-39 feedback=-35 action=490 answer=None done=826 turns=1 frames=4 task=862.2 idle=134.1
+loop-search 3: ok state=done endpoint=-40 feedback=-37 action=491 answer=None done=832 turns=1 frames=4 task=868.6 idle=134.5
+loop-search 4: ok state=done endpoint=-40 feedback=-35 action=491 answer=None done=832 turns=1 frames=4 task=866.6 idle=134.5
+loop-search 5: ok state=done endpoint=-40 feedback=-34 action=515 answer=None done=902 turns=1 frames=4 task=924.6 idle=134.3
+loop-search 6: ok state=done endpoint=-40 feedback=-36 action=493 answer=None done=859 turns=1 frames=4 task=888.1 idle=125.7
+loop-search 7: ok state=done endpoint=-40 feedback=-21 action=504 answer=None done=844 turns=1 frames=4 task=877.0 idle=145.2
+loop-search 8: ok state=done endpoint=-39 feedback=-36 action=491 answer=None done=829 turns=1 frames=4 task=864.8 idle=134.8
+loop-search 9: ok state=done endpoint=-39 feedback=-21 action=505 answer=None done=844 turns=1 frames=4 task=869.0 idle=135.7
+loop-search 10: ok state=done endpoint=-39 feedback=-35 action=490 answer=None done=827 turns=1 frames=4 task=863.7 idle=136.0
+loop-search 11: ok state=done endpoint=-39 feedback=-36 action=490 answer=None done=830 turns=1 frames=4 task=866.6 idle=133.5
+loop-search 12: ok state=done endpoint=-39 feedback=-34 action=491 answer=None done=828 turns=1 frames=4 task=863.8 idle=134.9
+loop-search 13: ok state=done endpoint=-40 feedback=-34 action=492 answer=None done=834 turns=1 frames=4 task=869.2 idle=136.0
+loop-search 14: ok state=done endpoint=-36 feedback=-27 action=499 answer=None done=852 turns=1 frames=4 task=878.7 idle=134.4
+loop-search 15: ok state=done endpoint=-39 feedback=-33 action=508 answer=None done=848 turns=1 frames=4 task=882.5 idle=136.2
+loop-search 16: ok state=done endpoint=-40 feedback=-36 action=490 answer=None done=829 turns=1 frames=4 task=865.3 idle=134.9
+loop-search 17: ok state=done endpoint=-39 feedback=-34 action=491 answer=None done=837 turns=1 frames=4 task=872.0 idle=135.1
+loop-search 18: ok state=done endpoint=-40 feedback=-35 action=491 answer=None done=872 turns=1 frames=4 task=897.0 idle=123.2
+loop-search 19: ok state=done endpoint=-39 feedback=-30 action=502 answer=None done=845 turns=1 frames=4 task=878.9 idle=136.3
+loop-search 20: ok state=done endpoint=-39 feedback=-30 action=496 answer=None done=847 turns=1 frames=4 task=879.3 idle=145.6
+loop-open 1: ok state=done endpoint=-39 feedback=-34 action=493 answer=None done=1892 turns=2 frames=7 task=1920.9 idle=291.2
+loop-open 2: ok state=done endpoint=-38 feedback=-34 action=515 answer=None done=1828 turns=2 frames=7 task=1864.0 idle=292.2
+loop-open 3: ok state=done endpoint=-39 feedback=-33 action=493 answer=None done=1793 turns=2 frames=7 task=1828.3 idle=291.7
+loop-open 4: ok state=done endpoint=-38 feedback=-33 action=508 answer=None done=1843 turns=2 frames=7 task=1873.7 idle=302.7
+loop-open 5: ok state=done endpoint=-40 feedback=-23 action=510 answer=None done=1841 turns=2 frames=7 task=1870.0 idle=309.4
+loop-open 6: ok state=done endpoint=-35 feedback=-8 action=516 answer=None done=1853 turns=2 frames=7 task=1870.8 idle=308.1
+loop-open 7: ok state=done endpoint=-38 feedback=-21 action=512 answer=None done=1825 turns=2 frames=7 task=1853.6 idle=287.9
+loop-open 8: ok state=done endpoint=-26 feedback=-8 action=521 answer=None done=1838 turns=2 frames=7 task=1847.3 idle=303.8
+loop-open 9: ok state=done endpoint=-39 feedback=-34 action=496 answer=None done=1858 turns=2 frames=7 task=1874.3 idle=288.6
+loop-open 10: ok state=done endpoint=-38 feedback=-32 action=513 answer=None done=1833 turns=2 frames=7 task=1867.9 idle=305.5
+loop-open 11: ok state=done endpoint=-39 feedback=-33 action=500 answer=None done=1817 turns=2 frames=7 task=1852.2 idle=298.9
+loop-open 12: ok state=done endpoint=-39 feedback=-33 action=492 answer=None done=1792 turns=2 frames=7 task=1827.1 idle=289.5
+loop-open 13: ok state=done endpoint=-39 feedback=-32 action=507 answer=None done=1812 turns=2 frames=7 task=1846.7 idle=293.1
+loop-open 14: ok state=done endpoint=-39 feedback=-36 action=507 answer=None done=1821 turns=2 frames=7 task=1857.0 idle=276.3
+loop-open 15: ok state=done endpoint=-38 feedback=-9 action=515 answer=None done=1816 turns=2 frames=7 task=1837.5 idle=300.0
+loop-open 16: ok state=done endpoint=-39 feedback=-33 action=492 answer=None done=1805 turns=2 frames=7 task=1840.3 idle=291.5
+loop-open 17: ok state=done endpoint=-39 feedback=-34 action=494 answer=None done=1815 turns=2 frames=7 task=1848.6 idle=291.8
+loop-open 18: ok state=done endpoint=-39 feedback=-33 action=499 answer=None done=1848 turns=2 frames=7 task=1882.5 idle=337.4
+loop-open 19: ok state=done endpoint=-38 feedback=-22 action=514 answer=None done=1871 turns=2 frames=7 task=1895.5 idle=308.9
+loop-open 20: ok state=done endpoint=-37 feedback=-24 action=513 answer=None done=1838 turns=2 frames=7 task=1866.7 idle=294.4
+loop-menu 1: ok state=done endpoint=-19 feedback=-14 action=512 answer=None done=1632 turns=2 frames=7 task=1647.9 idle=309.5
+loop-menu 2: ok state=done endpoint=-20 feedback=-15 action=511 answer=None done=1645 turns=2 frames=7 task=1661.6 idle=312.3
+loop-menu 3: ok state=done endpoint=-18 feedback=-9 action=523 answer=None done=1657 turns=2 frames=7 task=1669.6 idle=312.3
+loop-menu 4: ok state=done endpoint=-18 feedback=-7 action=519 answer=None done=1657 turns=2 frames=7 task=1667.4 idle=314.8
+loop-menu 5: ok state=done endpoint=-19 feedback=-13 action=526 answer=None done=1627 turns=2 frames=7 task=1641.5 idle=289.3
+loop-menu 6: ok state=done endpoint=-19 feedback=-15 action=512 answer=None done=1629 turns=2 frames=7 task=1645.2 idle=308.6
+loop-menu 7: ok state=done endpoint=-19 feedback=-14 action=510 answer=None done=1627 turns=2 frames=7 task=1642.9 idle=310.6
+loop-menu 8: ok state=done endpoint=-19 feedback=-16 action=509 answer=None done=1630 turns=2 frames=7 task=1646.3 idle=312.4
+loop-menu 9: ok state=done endpoint=-19 feedback=-16 action=509 answer=None done=1627 turns=2 frames=7 task=1644.1 idle=310.9
+loop-menu 10: ok state=done endpoint=-19 feedback=-15 action=510 answer=None done=1627 turns=2 frames=7 task=1643.3 idle=308.9
+loop-menu 11: ok state=done endpoint=-19 feedback=-16 action=509 answer=None done=1622 turns=2 frames=7 task=1639.0 idle=308.4
+loop-menu 12: ok state=done endpoint=-19 feedback=-16 action=509 answer=None done=1626 turns=2 frames=7 task=1643.6 idle=312.0
+loop-menu 13: ok state=done endpoint=-19 feedback=-15 action=511 answer=None done=1627 turns=2 frames=7 task=1643.2 idle=308.8
+loop-menu 14: ok state=done endpoint=-19 feedback=-15 action=510 answer=None done=1623 turns=2 frames=7 task=1639.1 idle=308.3
+loop-menu 15: ok state=done endpoint=-19 feedback=-16 action=511 answer=None done=1626 turns=2 frames=7 task=1641.8 idle=309.5
+loop-menu 16: ok state=done endpoint=-19 feedback=-16 action=509 answer=None done=1623 turns=2 frames=7 task=1640.3 idle=308.8
+loop-menu 17: ok state=done endpoint=-20 feedback=-17 action=507 answer=None done=1624 turns=2 frames=7 task=1641.5 idle=311.0
+loop-menu 18: ok state=done endpoint=-19 feedback=-14 action=510 answer=None done=1627 turns=2 frames=7 task=1642.9 idle=309.0
+loop-menu 19: ok state=done endpoint=-19 feedback=-16 action=511 answer=None done=1631 turns=2 frames=7 task=1647.8 idle=307.8
+loop-menu 20: ok state=done endpoint=-19 feedback=-16 action=509 answer=None done=1624 turns=2 frames=7 task=1641.3 idle=310.2
+
+Simulator run with a stub model: Freefall's own overhead, not model speed.
+lat-main: 20 runs per scenario, seed 1, endpoint release:0, ttft 480 ms, stt 0 ms, decision 177 ms, jitter 0.00
+machine: Apple M5, Darwin 27.3.0, Python 3.12.13
+date: 2026-12-28
+ms from the end of speech
+| task | success | steps | cancelled turns | commands | decider calls | screenshots per step | task ms | idle ms | capture ms (frame) | encode ms (frame) | frame age ms (step) | model ms (step) | action ms (command) | app ms (command) | verify ms (step) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| loop-search | 20/20 | 1.0 / 1.0 | 1.0 / 1.0 | 2.0 / 2.0 | 1.0 / 1.0 | 4.0 / 4.0 | 869 / 889 | 135 / 137 | 1.1 / 1.7 | 1.1 / 1.4 | 105 / 116 | 527 / 531 | 24 / 30 | 135 / 155 | 315 / 326 |
+| loop-open | 20/20 | 2.0 / 2.0 | 1.0 / 1.0 | 3.0 / 3.0 | 2.0 / 2.0 | 3.5 / 3.5 | 1860 / 1884 | 294 / 309 | 1.1 / 1.6 | 1.3 / 1.5 | 103 / 119 | 523 / 538 | 30 / 209 | 154 / 160 | 318 / 359 |
+| loop-menu | 20/20 | 2.0 / 2.0 | 1.0 / 1.0 | 2.0 / 2.0 | 1.0 / 1.0 | 3.5 / 3.5 | 1643 / 1662 | 310 / 312 | 0.8 / 1.1 | 0.8 / 1.3 | 264 / 423 | 504 / 505 | 121 / 201 | 104 / 155 | 207 / 258 |
+
+Model calls as a provider sees them (prompt cache, repeated images):
+| task | planner calls | decider calls | prefix kept (planner call) | system prompt same | images sent | images unique | repeat images | requests with a frame twice |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| loop-search | 2.0 / 2.0 | 2.0 / 2.0 | 0.9 / 0.9 | 40/40 | 4.0 / 4.0 | 2.0 / 2.0 | 2.0 / 2.0 | 0 |
+| loop-open | 3.0 / 3.0 | 4.0 / 4.0 | 0.8 / 0.9 | 60/60 | 7.0 / 7.0 | 3.0 / 3.0 | 4.0 / 4.0 | 0 |
+| loop-menu | 3.0 / 3.0 | 4.0 / 4.0 | 0.8 / 0.9 | 60/60 | 7.0 / 7.0 | 3.0 / 3.0 | 4.0 / 4.0 | 0 |
+$ bench_speed.py --launch --runs 20 --label lat-main
+brain from <checkout>/.scratch/ref-main/src/freefall
+launch 1: listening_ms=107.4 session_ms=123.4 ready_ms=135.2
+launch 2: listening_ms=90.3 session_ms=104.4 ready_ms=107.1
+launch 3: listening_ms=96.3 session_ms=111.0 ready_ms=113.6
+launch 4: listening_ms=91.1 session_ms=104.5 ready_ms=106.7
+launch 5: listening_ms=101.0 session_ms=114.8 ready_ms=116.7
+launch 6: listening_ms=73.5 session_ms=84.4 ready_ms=86.1
+launch 7: listening_ms=68.6 session_ms=79.8 ready_ms=81.3
+launch 8: listening_ms=74.4 session_ms=84.6 ready_ms=85.9
+launch 9: listening_ms=68.3 session_ms=79.1 ready_ms=80.7
+launch 10: listening_ms=67.2 session_ms=77.7 ready_ms=79.2
+launch 11: listening_ms=67.1 session_ms=77.8 ready_ms=79.3
+launch 12: listening_ms=68.4 session_ms=78.6 ready_ms=80.1
+launch 13: listening_ms=67.6 session_ms=78.5 ready_ms=80.1
+launch 14: listening_ms=67.6 session_ms=77.6 ready_ms=79.1
+launch 15: listening_ms=67.7 session_ms=77.8 ready_ms=79.2
+launch 16: listening_ms=62.8 session_ms=72.2 ready_ms=73.7
+launch 17: listening_ms=62.3 session_ms=72.1 ready_ms=73.6
+launch 18: listening_ms=62.0 session_ms=71.4 ready_ms=72.9
+launch 19: listening_ms=66.3 session_ms=76.1 ready_ms=77.5
+launch 20: listening_ms=67.6 session_ms=77.1 ready_ms=78.5
+
+Simulator run, no model: brain process start to the first frame, Freefall's own time.
+lat-main: 20 launches
+machine: Apple M5, Darwin 27.3.0, Python 3.12.13
+date: 2026-12-28
+| from brain process start | median ms | p90 ms | n |
+|---|---:|---:|---:|
+| brain listening (first WebSocket connect) | 68 | 97 | 20/20 |
+| session created | 79 | 111 | 20/20 |
+| ready: first frame captured, encoded and sent | 80 | 114 | 20/20 |
+wrote benchmarks/latency/main.json
+main = dev 9c899c04a16f013cac4e5ec325580dcf4c4253e4; Apple M5, Darwin 27.3.0, Python 3.12.13, 2026-12-28
+Simulator run, stub model and decider at fixed waits: Freefall's own time, not model speed.
+| ms | baseline p50 | p95 |
+|---|---:|---:|
+| per step | 867 | 1065 |
+| request to first action | 532 | 552 |
+| task | 1643 | 1875 |
+| part: capture | 1.0 | 1.7 |
+| part: encode | 1.2 | 1.6 |
+| part: frame age | 104 | 423 |
+| part: model | 508 | 538 |
+| part: action | 25 | 207 |
+| part: app | 153 | 160 |
+| part: verify | 257 | 348 |
+| part: idle | 293 | 312 |
+| part: screenshots per step | 3.5 | 4.0 |
+| part: prompt prefix kept | 0.9 | 0.9 |
+| part: repeat images per task | 4.0 | 4.0 |
+| part: requests with a frame twice | 0.0 | 0.0 |
+| launch to ready | 80 | 118 |
+| hotkey to overlay | not measured | |

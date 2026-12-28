@@ -1,0 +1,32 @@
+Auto-merging app/Sources/FreefallClient/ClientSession.swift
+Auto-merging app/Sources/FreefallCore/Protocol.swift
+Verified PR #2086 merged tree 49b9e51401f0caf479e91d5bb6d29ed3c9948e26
+Freefall PR #2086 | client microbenchmark | local worktree comparison
+A  upstream main snapshot 9c899c04a16f013cac4e5ec325580dcf4c4253e4
+B  files on disk, including uncommitted edits | checkout HEAD 9c899c04a16f013cac4e5ec325580dcf4c4253e4
+macOS 27.3 | arm64 | Apple M5
+Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
+swiftc -swift-version 5 -O -whole-module-optimization -j 2
+Timed scope: typed payload to envelope text. No network, AX reads or ID creation.
+A Protocol.swift SHA-256 1d375a5c592bb661f39cded4ed6da5a78ddfdf6ec20604a3ef7f028dc375e0d2
+A JSONValue.swift SHA-256 96e2489662b1e825de7b44f6248f47b18bc0cda3fa2e664f6c58ce16afd5b110
+B Protocol.swift SHA-256 04cca796fc8052d1661c96a7dfc220c231517bf733b3119fc94438bd799e010c
+B JSONValue.swift SHA-256 96e2489662b1e825de7b44f6248f47b18bc0cda3fa2e664f6c58ce16afd5b110
+PASS Identical UTF-8 for all 151 sizes, 0 to 150 rows. Fixed evt_1, session s and timestamp 1.25.
+Identical fixture output, SHA-256 e2183d5cc155901173f7c253484b91297b694d35e75049efd6ef90a85eb144ea
+40 paired rounds, alternating AB and BA. Each process warms up with 5 encodes per size, then times 24 encodes at 30 rows and 8 at 150.
+Each value is a batch mean in microseconds per event.
+Nearest-rank p50/p95 across batch means, ranks 20 and 38 of 40.
+Process startup, fixture construction and validation are outside the timer.
+These timings exclude end-to-end step latency.
+
+Raw batch means (us/event)
+ax_30 A 433.745 437.592 445.752 482.632 436.828 472.248 495.387 501.731 515.823 526.285 501.889 499.425 543.708 486.311 530.755 502.769 605.819 512.163 514.234 522.184 568.293 512.391 535.193 568.587 550.335 566.675 518.868 543.901 531.762 572.097 522.314 525.974 531.330 527.521 546.622 524.057 550.996 516.339 584.700 554.816
+ax_30 B 58.424 57.863 60.332 59.241 65.991 67.389 61.326 60.514 72.260 86.144 76.835 68.800 69.139 64.535 67.467 116.971 69.486 75.396 70.316 67.146 103.620 68.969 68.125 81.066 72.835 71.040 70.318 69.040 70.108 71.309 79.024 63.814 72.637 70.000 68.366 69.488 69.337 74.523 71.616 80.257
+ax_150 A 2061.062 2040.761 2007.062 2080.073 2141.688 2211.292 2271.625 2386.516 2278.151 2531.865 2373.901 2455.469 2374.193 2418.719 2705.844 2696.588 3283.609 2444.354 2492.208 2454.193 2519.599 2393.510 2521.646 2548.151 2492.078 2489.729 2503.203 2879.828 2518.328 2396.536 2570.630 2612.177 2488.594 2518.807 2492.135 2465.130 2531.588 2627.823 2502.406 2537.536
+ax_150 B 275.927 260.578 258.229 280.839 288.828 272.896 312.927 313.078 389.500 280.729 296.135 316.896 342.448 319.391 308.167 349.729 417.672 435.792 310.714 420.604 301.615 380.802 324.427 313.979 432.672 310.786 332.938 307.802 320.755 315.469 306.302 389.609 305.979 372.432 328.839 339.260 314.880 323.344 323.719 316.125
+
+Summary (us/event)
+workload                   A_p50     A_p95     B_p50     B_p95
+ax_30                    522.314   572.097    69.486    86.144
+ax_150                  2489.729  2705.844   315.469   420.604

@@ -1,0 +1,8 @@
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite ProtocolTests started.
+◇ Test typedEventsMatchTheDynamicWireFormat() started.
+✔ Test typedEventsMatchTheDynamicWireFormat() passed after 0.002 seconds.
+✔ Suite ProtocolTests passed after 0.002 seconds.
+✔ Test run with 1 test in 1 suite passed after 0.002 seconds.

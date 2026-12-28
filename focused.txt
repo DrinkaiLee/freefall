@@ -1,0 +1,219 @@
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite ProtocolTests started.
+◇ Suite LiveProtocolTests started.
+◇ Suite ElementTableTests started.
+◇ Suite ProtocolSpecTests started.
+◇ Test typedEventsMatchTheDynamicWireFormat() started.
+◇ Test jsonValueNumbersStayIntegers() started.
+◇ Test nackAndResultsEncode() started.
+◇ Test envelopeRoundTrip() started.
+◇ Test decodeBrainCommands() started.
+◇ Test taskUpdatedAcceptsIntIDsAndStringNotes() started.
+◇ Test readsTheSpeechModelTool() started.
+◇ Test axResultEncodesElementsInFramePixels() started.
+◇ Test sessionCreateNamesMacOS() started.
+◇ Test sessionCreateAdvertisesLiveCapabilities() started.
+◇ Test voiceFramesRoundTrip() started.
+◇ Test liveEventsDecodeFromTheBrain() started.
+◇ Test liveStartAsksForVoiceOnlyWhenTold() started.
+◇ Test labelKnownValues() started.
+◇ Test mediaFrameRoundTripBigEndian() started.
+◇ Test aFailedSpeechModelRemovalShowsTheToolsReason() started.
+◇ Test staleCheckComparesRoleNameAndFrame() started.
+◇ Test elementCommandsPlanNoOSEvents() started.
+◇ Test defaultIsGeminiLive1AndDuplexIsAChoice() started.
+◇ Test appNeverStartsTheQwenStubOrTheFake() started.
+◇ Test elementLinesParseLikeThePythonGrammar() started.
+◇ Test tableListsActionableFirstInReadingOrderAndCaps() started.
+◇ Test wireShapes() started.
+◇ Test storeKeepsTheLastTables() started.
+◇ Test clientPayloadsEncodeOnlySpecKeys() started.
+◇ Test everySpecExampleDecodesIntoItsSwiftType() started.
+✔ Test jsonValueNumbersStayIntegers() passed after 0.001 seconds.
+✔ Test readsTheSpeechModelTool() passed after 0.001 seconds.
+✔ Test taskUpdatedAcceptsIntIDsAndStringNotes() passed after 0.001 seconds.
+✔ Test sessionCreateAdvertisesLiveCapabilities() passed after 0.001 seconds.
+✔ Test aFailedSpeechModelRemovalShowsTheToolsReason() passed after 0.001 seconds.
+✔ Test nackAndResultsEncode() passed after 0.001 seconds.
+✔ Test labelKnownValues() passed after 0.001 seconds.
+✔ Test staleCheckComparesRoleNameAndFrame() passed after 0.001 seconds.
+✔ Test liveEventsDecodeFromTheBrain() passed after 0.001 seconds.
+✔ Test elementCommandsPlanNoOSEvents() passed after 0.001 seconds.
+✔ Test defaultIsGeminiLive1AndDuplexIsAChoice() passed after 0.001 seconds.
+✔ Test voiceFramesRoundTrip() passed after 0.001 seconds.
+✔ Test liveStartAsksForVoiceOnlyWhenTold() passed after 0.001 seconds.
+✔ Test appNeverStartsTheQwenStubOrTheFake() passed after 0.001 seconds.
+✔ Test mediaFrameRoundTripBigEndian() passed after 0.001 seconds.
+✔ Test storeKeepsTheLastTables() passed after 0.001 seconds.
+✔ Test axResultEncodesElementsInFramePixels() passed after 0.001 seconds.
+✔ Test envelopeRoundTrip() passed after 0.001 seconds.
+✔ Test wireShapes() passed after 0.001 seconds.
+✔ Test tableListsActionableFirstInReadingOrderAndCaps() passed after 0.001 seconds.
+✔ Test decodeBrainCommands() passed after 0.001 seconds.
+✔ Suite LiveProtocolTests passed after 0.001 seconds.
+✔ Test elementLinesParseLikeThePythonGrammar() passed after 0.001 seconds.
+✔ Suite ElementTableTests passed after 0.001 seconds.
+✔ Test sessionCreateNamesMacOS() passed after 0.002 seconds.
+✔ Test typedEventsMatchTheDynamicWireFormat() passed after 0.002 seconds.
+✔ Suite ProtocolTests passed after 0.002 seconds.
+✔ Test clientPayloadsEncodeOnlySpecKeys() passed after 0.001 seconds.
+✔ Test everySpecExampleDecodesIntoItsSwiftType() passed after 0.002 seconds.
+✔ Suite ProtocolSpecTests passed after 0.003 seconds.
+✔ Test run with 26 tests in 4 suites passed after 0.003 seconds.
+◇ Test run started.
+↳ Testing Library Version: 2503
+↳ Target Platform: arm64e-apple-macos14.0
+◇ Suite PlanningTakeoverTests started.
+◇ Suite NoVoiceOutputTests started.
+◇ Suite SecureFieldMaskTests started.
+◇ Suite DirectPayloadTests started.
+◇ Test stopPendingPlanningBeforeTheFirstCommand() started.
+◇ Suite CompanionClientTests started.
+◇ Suite BrainProofTests started.
+◇ Test pushToTalkStillSendsTheMicrophone() started.
+◇ Test sessionCreateClaimsNoVoiceOut(withOverlay:) started.
+◇ Suite OnDeviceSpeechTests started.
+◇ Test sendEncodesThePayloadOnceInsideData() started.
+◇ Test aSayLineOnlyShowsItsBubble() started.
+◇ Test voiceOutputIsOff() started.
+◇ Test aCappedScanIsLoggedOncePerApp() started.
+◇ Test noSpeakerAndNoPlayerAreMade() started.
+◇ Test theSessionTellsTheBrainFramesAreHeld() started.
+◇ Test anyOtherErrorIsUnknown(error:) started.
+◇ Test nothingFocusedOrAnOrdinaryFieldIsNone() started.
+◇ Test typingDuringGuideBackgroundOrConfirmationDoesNotCancelTheTask() started.
+◇ Test ownWindowsAreScannedOnMainInBothCaptureModes() started.
+◇ Test badBoundsHoldTheFrame(rect:) started.
+◇ Test eachFocusedFailureHoldsTheFrame() started.
+◇ Test takeoverUsesTheExistingInputThresholdAndStopsLateCommands() started.
+◇ Test onlyNoValueAndUnsupportedCountAsAbsent() started.
+◇ Test noAccessibilityIsItsOwnCase() started.
+◇ Test screenFramesHideThePasswordFields() started.
+◇ Test ownWindowsStillHoldWhenFocusIsUnknown() started.
+◇ Test noFieldsLeavesTheFrameAsIs() started.
+◇ Test noAccessMessageNamesThePageOfThisMacOS() started.
+◇ Test liveAsksForNoVoice() started.
+◇ Test aHungProbeNeverStallsCapture() started.
+◇ Test theFocusedFieldIsMaskedOnEveryFrameAndTheScanIsCached() started.
+◇ Test withoutAccessibilityEveryFrameIsHeld() started.
+◇ Test missingOrFailedBoundsHoldTheFrame() started.
+◇ Test case passing 1 argument withOverlay → false to sessionCreateClaimsNoVoiceOut(withOverlay:) started.
+◇ Test aLastingHoldIsReportedOncePerReasonAndClearedWhenFramesFlow() started.
+◇ Test aRestartedCaptureContinuesTheFrameNumbering() started.
+◇ Test aPasswordFieldWithBoundsIsMasked() started.
+◇ Test case passing 1 argument withOverlay → true to sessionCreateClaimsNoVoiceOut(withOverlay:) started.
+◇ Test wholeScreenAsksSystemWideFocusEvenWithoutAFrontApp() started.
+◇ Test heldFramesAreNotSentAndSayWhyOnce() started.
+◇ Test case passing 1 argument error → AXError(rawValue: -25204) to anyOtherErrorIsUnknown(error:) started.
+◇ Test case passing 1 argument error → AXError(rawValue: -25200) to anyOtherErrorIsUnknown(error:) started.
+◇ Test case passing 1 argument rect → (1.0, 1.0, nan, 10.0) to badBoundsHoldTheFrame(rect:) started.
+◇ Test case passing 1 argument error → AXError(rawValue: -25202) to anyOtherErrorIsUnknown(error:) started.
+◇ Test case passing 1 argument rect → (nan, 1.0, 10.0, 10.0) to badBoundsHoldTheFrame(rect:) started.
+◇ Test case passing 1 argument error → AXError(rawValue: -25208) to anyOtherErrorIsUnknown(error:) started.
+◇ Test copyKeepsTheExactAnswer() started.
+◇ Test insertGoesToTheBrainThenRunsInTheDryRunExecutor() started.
+◇ Test case passing 1 argument rect → (1.0, inf, 10.0, 10.0) to badBoundsHoldTheFrame(rect:) started.
+◇ Test aListenerThatNeverAnswersIsClosed() started.
+◇ Test case passing 1 argument rect → (1.0, 1.0, 0.0, 10.0) to badBoundsHoldTheFrame(rect:) started.
+◇ Test case passing 1 argument rect → (1.0, 1.0, 10.0, -3.0) to badBoundsHoldTheFrame(rect:) started.
+◇ Test historyReplayIsSentAsAReplayAndNeverRemembered() started.
+◇ Test case passing 1 argument error → AXError(rawValue: -25201) to anyOtherErrorIsUnknown(error:) started.
+◇ Test sessionCreateCarriesAProofNeverTheToken() started.
+◇ Test privateModeInsertRule() started.
+◇ Test aBrainWithoutTheProofGetsNothing(proof:) started.
+◇ Test privateModeInsertInDriveIsRefusedOffTheSharedApp() started.
+◇ Test aProofFromAnotherNonceIsRefused() started.
+◇ Test aBrainTheUserChoseNeedsNoProofButCaptureWaitsForSessionCreated() started.
+◇ Test aForeignListenerNoteNamesThePortAndTheWayOut() started.
+◇ Test launchAtLoginIsOffUntilTurnedOn() started.
+◇ Test memoryGoesToTheBrainAsOneEvent() started.
+◇ Test proofsMatchTheBrains() started.
+◇ Test aFrameHoldIsNotReportedBeforeTheProof() started.
+◇ Test launchAtLoginExplainsApprovalAndErrors() started.
+◇ Test microphoneComesFromTheFakeList() started.
+◇ Test aClientWithoutTheRecognizerKeepsNoAudio() started.
+◇ Test theBrainTheAppStartedConnects() started.
+◇ Test whenAppleCannotHearItTheBrainsMessageShows() started.
+◇ Test withoutTheBrainsFlagNothingIsTranscribedHere() started.
+◇ Test eachPushToTalkStartsAFreshCopy() started.
+◇ Test theRealRequestIsAlwaysOnDevice() started.
+◇ Test pushToTalkPCMBecomesA24kMonoBuffer() started.
+◇ Test aRecordingTheBrainCouldNotTranscribeIsSentAsTextFromAppleOnDevice() started.
+◇ Test appleIsChosenOnlyWhenTheBrainAskedAndItRunsOnDevice() started.
+◇ Test aLanguageWithoutOnDeviceRecognitionNeverGoesToAServer() started.
+◇ Test theOrderIsConfiguredThenDownloadedThenAppleThenSetUp() started.
+◇ Test theLocaleIsTheVoiceLanguageElseTheMacs() started.
+✔ Test anyOtherErrorIsUnknown(error:) with 5 test cases passed after 0.001 seconds.
+✔ Test voiceOutputIsOff() passed after 0.002 seconds.
+✔ Test eachFocusedFailureHoldsTheFrame() passed after 0.001 seconds.
+✔ Test nothingFocusedOrAnOrdinaryFieldIsNone() passed after 0.004 seconds.
+✔ Test badBoundsHoldTheFrame(rect:) with 5 test cases passed after 0.004 seconds.
+◇ Test case passing 1 argument proof → nil to aBrainWithoutTheProofGetsNothing(proof:) started.
+✔ Test noAccessibilityIsItsOwnCase() passed after 0.028 seconds.
+◇ Test case passing 1 argument proof → "0fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff" to aBrainWithoutTheProofGetsNothing(proof:) started.
+◇ Test case passing 1 argument proof → "the brain's word" to aBrainWithoutTheProofGetsNothing(proof:) started.
+✔ Test ownWindowsStillHoldWhenFocusIsUnknown() passed after 0.030 seconds.
+✔ Test onlyNoValueAndUnsupportedCountAsAbsent() passed after 0.030 seconds.
+✔ Test theFocusedFieldIsMaskedOnEveryFrameAndTheScanIsCached() passed after 0.031 seconds.
+✔ Test missingOrFailedBoundsHoldTheFrame() passed after 0.031 seconds.
+✔ Test withoutAccessibilityEveryFrameIsHeld() passed after 0.031 seconds.
+✔ Test aPasswordFieldWithBoundsIsMasked() passed after 0.031 seconds.
+✔ Test wholeScreenAsksSystemWideFocusEvenWithoutAFrontApp() passed after 0.031 seconds.
+✔ Test aCappedScanIsLoggedOncePerApp() passed after 0.031 seconds.
+✔ Test copyKeepsTheExactAnswer() passed after 0.031 seconds.
+✔ Test noFieldsLeavesTheFrameAsIs() passed after 0.032 seconds.
+✔ Test noAccessMessageNamesThePageOfThisMacOS() passed after 0.032 seconds.
+✔ Test sendEncodesThePayloadOnceInsideData() passed after 0.032 seconds.
+✔ Test privateModeInsertRule() passed after 0.031 seconds.
+✔ Test historyReplayIsSentAsAReplayAndNeverRemembered() passed after 0.031 seconds.
+✔ Test privateModeInsertInDriveIsRefusedOffTheSharedApp() passed after 0.031 seconds.
+✔ Test aBrainWithoutTheProofGetsNothing(proof:) with 3 test cases passed after 0.031 seconds.
+✔ Test aProofFromAnotherNonceIsRefused() passed after 0.031 seconds.
+✔ Test aForeignListenerNoteNamesThePortAndTheWayOut() passed after 0.031 seconds.
+✔ Test launchAtLoginIsOffUntilTurnedOn() passed after 0.031 seconds.
+✔ Test sessionCreateCarriesAProofNeverTheToken() passed after 0.031 seconds.
+✔ Test proofsMatchTheBrains() passed after 0.031 seconds.
+✔ Test memoryGoesToTheBrainAsOneEvent() passed after 0.031 seconds.
+✔ Test aBrainTheUserChoseNeedsNoProofButCaptureWaitsForSessionCreated() passed after 0.031 seconds.
+✔ Test aFrameHoldIsNotReportedBeforeTheProof() passed after 0.031 seconds.
+✔ Test stopPendingPlanningBeforeTheFirstCommand() passed after 0.032 seconds.
+✔ Test pushToTalkStillSendsTheMicrophone() passed after 0.032 seconds.
+✔ Test launchAtLoginExplainsApprovalAndErrors() passed after 0.031 seconds.
+✔ Suite DirectPayloadTests passed after 0.032 seconds.
+✔ Test theBrainTheAppStartedConnects() passed after 0.031 seconds.
+✔ Test aSayLineOnlyShowsItsBubble() passed after 0.033 seconds.
+✔ Test microphoneComesFromTheFakeList() passed after 0.032 seconds.
+✔ Test noSpeakerAndNoPlayerAreMade() passed after 0.034 seconds.
+✔ Test typingDuringGuideBackgroundOrConfirmationDoesNotCancelTheTask() passed after 0.034 seconds.
+✔ Test sessionCreateClaimsNoVoiceOut(withOverlay:) with 2 test cases passed after 0.034 seconds.
+✔ Test takeoverUsesTheExistingInputThresholdAndStopsLateCommands() passed after 0.034 seconds.
+✔ Suite PlanningTakeoverTests passed after 0.035 seconds.
+✔ Test liveAsksForNoVoice() passed after 0.035 seconds.
+✔ Suite NoVoiceOutputTests passed after 0.035 seconds.
+✔ Test aLanguageWithoutOnDeviceRecognitionNeverGoesToAServer() passed after 0.034 seconds.
+✔ Test ownWindowsAreScannedOnMainInBothCaptureModes() passed after 0.036 seconds.
+✔ Test theSessionTellsTheBrainFramesAreHeld() passed after 0.036 seconds.
+✔ Test aClientWithoutTheRecognizerKeepsNoAudio() passed after 0.036 seconds.
+✔ Test withoutTheBrainsFlagNothingIsTranscribedHere() passed after 0.036 seconds.
+✔ Test theRealRequestIsAlwaysOnDevice() passed after 0.036 seconds.
+✔ Test eachPushToTalkStartsAFreshCopy() passed after 0.036 seconds.
+✔ Test pushToTalkPCMBecomesA24kMonoBuffer() passed after 0.036 seconds.
+✔ Test theOrderIsConfiguredThenDownloadedThenAppleThenSetUp() passed after 0.036 seconds.
+✔ Test theLocaleIsTheVoiceLanguageElseTheMacs() passed after 0.036 seconds.
+✔ Test appleIsChosenOnlyWhenTheBrainAskedAndItRunsOnDevice() passed after 0.036 seconds.
+✔ Test insertGoesToTheBrainThenRunsInTheDryRunExecutor() passed after 0.040 seconds.
+✔ Suite CompanionClientTests passed after 0.041 seconds.
+✔ Test aRecordingTheBrainCouldNotTranscribeIsSentAsTextFromAppleOnDevice() passed after 0.040 seconds.
+✔ Test whenAppleCannotHearItTheBrainsMessageShows() passed after 0.040 seconds.
+✔ Suite OnDeviceSpeechTests passed after 0.041 seconds.
+✔ Test aRestartedCaptureContinuesTheFrameNumbering() passed after 0.074 seconds.
+✔ Test aLastingHoldIsReportedOncePerReasonAndClearedWhenFramesFlow() passed after 0.090 seconds.
+✔ Test heldFramesAreNotSentAndSayWhyOnce() passed after 0.100 seconds.
+✔ Test screenFramesHideThePasswordFields() passed after 0.100 seconds.
+✔ Test aHungProbeNeverStallsCapture() passed after 0.114 seconds.
+✔ Suite SecureFieldMaskTests passed after 0.114 seconds.
+✔ Test aListenerThatNeverAnswersIsClosed() passed after 0.666 seconds.
+✔ Suite BrainProofTests passed after 0.667 seconds.
+✔ Test run with 61 tests in 7 suites passed after 0.668 seconds.

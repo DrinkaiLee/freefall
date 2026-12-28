@@ -1,0 +1,13 @@
+Freefall PR #2086 | protocol equivalence | local worktree comparison
+A  upstream main snapshot 9c899c04a16f013cac4e5ec325580dcf4c4253e4
+B  files on disk, including uncommitted edits | checkout HEAD 96efbc5d27d0151492b73baa85fa5b668156da1a
+macOS 27.3 | arm64 | Apple M5
+Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)
+swiftc -swift-version 5 -O -whole-module-optimization -j 2
+Untimed check of new protocol fields. No network, AX reads or ID creation.
+A Protocol.swift SHA-256 1d375a5c592bb661f39cded4ed6da5a78ddfdf6ec20604a3ef7f028dc375e0d2
+A JSONValue.swift SHA-256 96e2489662b1e825de7b44f6248f47b18bc0cda3fa2e664f6c58ce16afd5b110
+B Protocol.swift SHA-256 04cca796fc8052d1661c96a7dfc220c231517bf733b3119fc94438bd799e010c
+B JSONValue.swift SHA-256 96e2489662b1e825de7b44f6248f47b18bc0cda3fa2e664f6c58ce16afd5b110
+PASS: app + covered (151 AX tables, 0 to 150 rows) and two drive.reply cases matched across encoders and round-tripped.
+Identical fixture output, SHA-256 649cb11578bbd6de910290e30b116199417a6e9edf5d55f5a9f867598d8cc798

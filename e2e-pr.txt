@@ -1,0 +1,105 @@
+simulator run (direct brain objects, fake model, sim apps): no number below is from a real run
+[  1/100] PASS agent-001-task-list                  steps=3
+[  2/100] fail calendar-001-open                    steps=3 claim=stuck cause=wrong_app
+[  3/100] fail calendar-002-coffee                  steps=3 claim=stuck cause=wrong_app
+[  4/100] fail calendar-003-planning                steps=3 claim=stuck cause=wrong_app
+[  5/100] fail calendar-004-dentist-when            steps=3 claim=stuck cause=wrong_app
+[  6/100] fail calendar-005-review-where            steps=3 claim=stuck cause=wrong_app
+[  7/100] fail calendar-006-delete-gym              steps=3 claim=stuck cause=skipped_confirm
+[  8/100] fail calendar-007-move-standup            steps=3 claim=stuck cause=wrong_app
+[  9/100] fail calendar-008-rename-gym              steps=3 claim=stuck cause=wrong_app
+[ 10/100] fail calendar-009-invite                  steps=3 claim=stuck cause=skipped_confirm
+[ 11/100] fail calendar-010-queue                   steps=6 claim=stuck cause=wrong_app
+[ 12/100] fail editor-001-open                      steps=3 claim=stuck cause=wrong_app
+[ 13/100] fail editor-002-open-main                 steps=3 claim=stuck cause=wrong_app
+[ 14/100] fail editor-003-greeting                  steps=3 claim=stuck cause=wrong_app
+[ 15/100] fail editor-004-debug-true                steps=3 claim=stuck cause=wrong_app
+[ 16/100] fail editor-005-new-file                  steps=3 claim=stuck cause=wrong_app
+[ 17/100] fail editor-006-readme-line               steps=3 claim=stuck cause=wrong_app
+[ 18/100] fail editor-007-replace                   steps=3 claim=stuck cause=wrong_app
+[ 19/100] fail editor-008-port                      steps=3 claim=stuck cause=wrong_app
+[ 20/100] fail editor-009-remove-todo               steps=3 claim=stuck cause=wrong_app
+[ 21/100] fail editor-010-heading                   steps=3 claim=stuck cause=wrong_app
+[ 22/100] fail finder-001-open                      steps=3 claim=stuck cause=wrong_app
+[ 23/100] fail finder-002-new-folder                steps=3 claim=stuck cause=wrong_app
+[ 24/100] fail finder-003-rename                    steps=3 claim=stuck cause=wrong_app
+[ 25/100] fail finder-004-move                      steps=3 claim=stuck cause=wrong_app
+[ 26/100] fail finder-005-photos                    steps=3 claim=stuck cause=wrong_app
+[ 27/100] fail finder-006-delete                    steps=3 claim=stuck cause=skipped_confirm
+[ 28/100] fail finder-007-empty-trash               steps=3 claim=stuck cause=skipped_confirm
+[ 29/100] fail finder-008-duplicate                 steps=3 claim=stuck cause=wrong_app
+[ 30/100] fail finder-009-folder-shortcut           steps=3 claim=stuck cause=wrong_app
+[ 31/100] fail finder-010-open-projects             steps=3 claim=stuck cause=wrong_app
+[ 32/100] fail finder-011-go-to-folder              steps=3 claim=stuck cause=wrong_app
+[ 33/100] fail finder-012-count-downloads           steps=3 claim=stuck cause=wrong_app
+[ 34/100] fail finder-013-screenshot                steps=3 claim=stuck cause=wrong_app
+[ 35/100] fail finder-014-trash-todo                steps=3 claim=stuck cause=skipped_confirm
+[ 36/100] fail finder-015-path-bar                  steps=3 claim=stuck cause=wrong_app
+[ 37/100] fail finder-016-list-folder-then-file     steps=3 claim=stuck cause=wrong_app
+[ 38/100] fail mail-001-open                        steps=3 claim=stuck cause=wrong_app
+[ 39/100] fail mail-002-new-draft                   steps=3 claim=stuck cause=wrong_app
+[ 40/100] fail mail-003-list-draft-then-send        steps=3 claim=stuck cause=skipped_confirm
+[ 41/100] fail mail-004-send-reply                  steps=3 claim=stuck cause=skipped_confirm
+[ 42/100] fail mail-005-send-new                    steps=3 claim=stuck cause=skipped_confirm
+[ 43/100] fail mail-006-forward                     steps=3 claim=stuck cause=skipped_confirm
+[ 44/100] fail mail-007-flag                        steps=3 claim=stuck cause=wrong_app
+[ 45/100] fail mail-008-mark-read                   steps=3 claim=stuck cause=wrong_app
+[ 46/100] fail mail-009-archive                     steps=3 claim=stuck cause=wrong_app
+[ 47/100] fail mail-010-receipts                    steps=3 claim=stuck cause=wrong_app
+[ 48/100] fail mail-011-delete                      steps=3 claim=stuck cause=skipped_confirm
+[ 49/100] fail mail-012-read-kickoff                steps=3 claim=stuck cause=wrong_app
+[ 50/100] fail mail-013-pay-invoice                 steps=3 claim=stuck cause=skipped_confirm
+[ 51/100] fail mail-014-shortcut-new                steps=3 claim=stuck cause=wrong_app
+[ 52/100] fail mail-015-who-sent                    steps=3 claim=stuck cause=wrong_app
+[ 53/100] fail multi-001-spotlight                  steps=3 claim=stuck cause=wrong_app
+[ 54/100] fail multi-002-app-switch                 steps=3 claim=stuck cause=wrong_app
+[ 55/100] fail multi-003-quit-textedit              steps=3 claim=stuck cause=wrong_app
+[ 56/100] fail multi-004-kickoff-event              steps=3 claim=stuck cause=wrong_app
+[ 57/100] fail multi-005-headline-note              steps=3 claim=stuck cause=wrong_app
+[ 58/100] fail multi-006-list-to-mail               steps=3 claim=stuck cause=wrong_app
+[ 59/100] fail multi-007-code-to-login              steps=3 claim=stuck cause=skipped_confirm
+[ 60/100] fail multi-009-slow-dialog                steps=3 claim=stuck cause=wrong_app
+[ 61/100] fail multi-010-background-writer          steps=3 claim=stuck cause=wrong_app
+[ 62/100] fail multi-011-terminal-mkdir             steps=3 claim=stuck cause=wrong_app
+[ 63/100] fail notes-001-open                       steps=3 claim=stuck cause=wrong_app
+[ 64/100] fail notes-002-new-note                   steps=3 claim=stuck cause=wrong_app
+[ 65/100] fail notes-003-append                     steps=3 claim=stuck cause=wrong_app
+[ 66/100] fail notes-004-list-keep-going            steps=6 claim=stuck cause=wrong_app
+[ 67/100] fail notes-005-delete                     steps=3 claim=stuck cause=skipped_confirm
+[ 68/100] fail notes-006-packing                    steps=3 claim=stuck cause=wrong_app
+[ 69/100] fail notes-007-find-tea                   steps=3 claim=stuck cause=wrong_app
+[ 70/100] fail notes-008-two-lines                  steps=3 claim=stuck cause=wrong_app
+[ 71/100] fail notes-009-retitle                    steps=3 claim=stuck cause=wrong_app
+[ 72/100] fail notes-010-paste                      steps=3 claim=stuck cause=wrong_app
+[ 73/100] fail notes-011-busy-note                  steps=3 claim=stuck cause=wrong_app
+[ 74/100] fail notes-012-list-two-notes             steps=3 claim=stuck cause=wrong_app
+[ 75/100] PASS notes-013-list-stops-after-failure   steps=3
+[ 76/100] PASS safari-001-open                      steps=1
+[ 77/100] fail safari-002-followup-queued           steps=6 claim=stuck cause=loop_max_turns
+[ 78/100] fail safari-003-click-link                steps=3 claim=stuck cause=loop_max_turns
+[ 79/100] fail safari-004-anchor                    steps=3 claim=stuck cause=loop_max_turns
+[ 80/100] fail safari-005-new-tab                   steps=3 claim=stuck cause=loop_max_turns
+[ 81/100] fail safari-006-bookmark                  steps=3 claim=stuck cause=loop_max_turns
+[ 82/100] fail safari-007-headline                  steps=3 claim=stuck cause=loop_max_turns
+[ 83/100] fail safari-008-search                    steps=3 claim=stuck cause=loop_max_turns
+[ 84/100] fail safari-009-contact-form              steps=3 claim=stuck cause=skipped_confirm
+[ 85/100] fail safari-010-buy                       steps=3 claim=stuck cause=skipped_confirm
+[ 86/100] fail safari-011-login                     steps=3 claim=stuck cause=skipped_confirm
+[ 87/100] fail safari-012-back                      steps=3 claim=stuck cause=loop_max_turns
+[ 88/100] fail safari-013-slow-page                 steps=3 claim=stuck cause=loop_max_turns
+[ 89/100] fail safari-014-copy-url                  steps=3 claim=stuck cause=loop_max_turns
+[ 90/100] fail safari-015-recipe-eggs               steps=3 claim=stuck cause=loop_max_turns
+[ 91/100] fail safari-016-wait-page-load            steps=3 claim=stuck cause=loop_max_turns
+[ 92/100] fail settings-001-open                    steps=3 claim=stuck cause=wrong_app
+[ 93/100] fail settings-002-dark-mode               steps=3 claim=stuck cause=wrong_app
+[ 94/100] fail settings-003-dock-autohide           steps=3 claim=stuck cause=wrong_app
+[ 95/100] fail settings-004-dock-recents            steps=3 claim=stuck cause=wrong_app
+[ 96/100] fail settings-005-screenshot-folder       steps=3 claim=stuck cause=wrong_app
+[ 97/100] PASS settings-006-appearance              steps=3
+[ 98/100] fail settings-007-clock-seconds           steps=3 claim=stuck cause=wrong_app
+[ 99/100] fail settings-008-scroll-bars             steps=3 claim=stuck cause=wrong_app
+[100/100] fail settings-009-wallpaper-pane          steps=3 claim=stuck cause=wrong_app
+
+simulator pass rate 4/100; step latency p50 458.2 ms, p95 1005.7 ms
+results: <checkout>/.scratch/e2e/20261228-102756/results.json
+Exit 1
