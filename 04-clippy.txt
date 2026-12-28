@@ -1,0 +1,6 @@
+$ cargo clippy --locked --offline -j 2 --manifest-path clients/Cargo.toml --workspace --all-targets -- -D warnings
+    Checking freefall-client-core v0.3.1 (<repo>/clients/core)
+    Checking freefall-windows v0.3.1 (<repo>/clients/windows)
+    Checking freefall-linux v0.3.1 (<repo>/clients/linux)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.28s
+Exit status: 0

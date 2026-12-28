@@ -1,0 +1,32 @@
+$ cargo test --locked --offline -j 2 --manifest-path clients/Cargo.toml -p freefall-client-core --lib privacy::tests::
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.09s
+     Running unittests src/lib.rs (.git/rust-build/debug/deps/freefall_client_core-3609fe6165f2fc0c)
+
+running 23 tests
+test privacy::tests::black_out_clears_every_pixel_of_a_hidden_window ... ok
+test privacy::tests::a_vault_under_another_window_is_hidden_only_where_it_shows ... ok
+test privacy::tests::candidates_in_one_dialog_share_text_before_the_cutoff ... ok
+test privacy::tests::dialog_text_is_capped_and_an_empty_inner_dialog_keeps_the_outer_one ... ok
+test privacy::tests::element_table_holds_only_the_target_and_lists_password_fields_by_role_and_frame_only ... ok
+test privacy::tests::elements_in_a_dialog_carry_its_title_and_text ... ok
+test privacy::tests::empty_controls_do_not_count_toward_the_element_limit ... ok
+test privacy::tests::frame_guard_latches_on_a_foreign_frame_or_pid_reuse ... ok
+test privacy::tests::full_screen_is_the_default_scope_and_captures_the_display ... ok
+test privacy::tests::gate_caps_first_read_rows_before_removing_visible_matches ... ok
+test privacy::tests::non_positive_bounds_skip_the_node_but_keep_visible_children ... ok
+test privacy::tests::only_the_visible_part_of_a_vault_is_hidden ... ok
+test privacy::tests::capped_table_matches_stable_reading_order_even_when_controls_overlap ... ok
+test privacy::tests::ordered_cutoff_keeps_the_outer_dialog_after_a_nested_one ... ok
+test privacy::tests::other_apps_names_never_reach_the_wire ... ok
+test privacy::tests::private_display_follows_the_top_window_of_the_bound_instance ... ok
+test privacy::tests::private_mode_crops_to_the_target_and_fails_closed ... ok
+test privacy::tests::private_mode_target_vaults_are_covered_only_by_the_targets_own_windows ... ok
+test privacy::tests::password_managers_are_known_by_process_name_or_system_title ... ok
+test privacy::tests::the_gate_rows_hold_what_the_read_listed_before_out_of_view_was_left_out ... ok
+test privacy::tests::the_focused_element_is_named_by_role_and_name_never_by_value ... ok
+test privacy::tests::the_gate_rows_never_name_a_password_field_or_another_app ... ok
+test privacy::tests::typing_lands_in_a_password_field_when_it_has_focus_or_was_clicked ... ok
+
+test result: ok. 23 passed; 0 failed; 0 ignored; 0 measured; 79 filtered out; finished in 0.01s
+
+Exit status: 0

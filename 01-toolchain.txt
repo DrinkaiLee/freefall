@@ -1,0 +1,22 @@
+$ sw_vers && sysctl -n machdep.cpu.brand_string && uname -m && rustc -Vv && cargo -V && rustup target list --installed && "$FREEFALL_PYTHON" -V && git rev-parse HEAD HEAD^ && git hash-object clients/core/src/privacy.rs
+ProductName:		macOS
+ProductVersion:		27.3
+BuildVersion:		26C62
+Apple M5
+arm64
+rustc 1.98.1 (48a229cea 2026-09-01)
+binary: rustc
+commit-hash: 48a229ceaefd4985c50990b14116b6d856af0985
+commit-date: 2026-09-01
+host: aarch64-apple-darwin
+release: 1.98.1
+LLVM version: 22.1.8
+cargo 1.98.1 (797e8a9bc 2026-08-05)
+aarch64-apple-darwin
+x86_64-pc-windows-msvc
+x86_64-unknown-linux-gnu
+Python 3.12.13
+7893ef8a9417664e2e051eeca162513ff2d22fb2
+9c899c04a16f013cac4e5ec325580dcf4c4253e4
+ce990d2ca9f5e4097c2987025210a8ab5dfc2ca4
+Exit status: 0

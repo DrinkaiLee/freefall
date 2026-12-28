@@ -1,0 +1,3 @@
+$ cargo check --locked --offline -j 2 --manifest-path clients/Cargo.toml --target x86_64-unknown-linux-gnu -p freefall-linux
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.14s
+Exit status: 0

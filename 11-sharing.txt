@@ -1,0 +1,41 @@
+$ bash /path/to/reproduce-sharing.sh .
+Upstream 9c899c04a16f013cac4e5ec325580dcf4c4253e4
+Patched privacy.rs blob ce990d2ca9f5e4097c2987025210a8ab5dfc2ca4
+Command: cargo test --locked --offline -j 2 --manifest-path clients/Cargo.toml -p freefall-client-core --lib privacy::tests::candidates_in_one_dialog_share_text_before_the_cutoff -- --exact
+[main + the single identical test]
+    Blocking waiting for file lock on build directory
+   Compiling freefall-client-core v0.3.1 (<temporary-checkout>/clients/core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.29s
+     Running unittests src/lib.rs (<target>/debug/deps/freefall_client_core-3609fe6165f2fc0c)
+
+running 1 test
+test privacy::tests::candidates_in_one_dialog_share_text_before_the_cutoff ... FAILED
+
+failures:
+
+---- privacy::tests::candidates_in_one_dialog_share_text_before_the_cutoff stdout ----
+
+thread 'privacy::tests::candidates_in_one_dialog_share_text_before_the_cutoff' (10751931) panicked at core/src/privacy.rs:872:13:
+assertion failed: std::ptr::eq(first, candidate.2.as_ref().unwrap().as_str())
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    privacy::tests::candidates_in_one_dialog_share_text_before_the_cutoff
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 98 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass `-p freefall-client-core --lib`
+Main exit 101
+[same checkout with the PR privacy.rs]
+   Compiling freefall-client-core v0.3.1 (<temporary-checkout>/clients/core)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.95s
+     Running unittests src/lib.rs (<target>/debug/deps/freefall_client_core-3609fe6165f2fc0c)
+
+running 1 test
+test privacy::tests::candidates_in_one_dialog_share_text_before_the_cutoff ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 101 filtered out; finished in 0.00s
+
+Patched exit 0
+Exit status: 0

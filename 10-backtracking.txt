@@ -1,0 +1,35 @@
+$ cargo test --locked --offline -j 2 --release --manifest-path clients/Cargo.toml -p freefall-gate --test backtracking
+   Compiling memchr v2.8.4
+   Compiling serde_core v1.0.230
+   Compiling aho-corasick v1.1.5
+   Compiling proc-macro2 v1.0.107
+   Compiling regex-syntax v0.8.12
+   Compiling regex-automata v0.4.19
+   Compiling bit-vec v0.8.0
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling zmij v1.0.23
+   Compiling bit-set v0.8.0
+   Compiling serde_json v1.0.157
+   Compiling fancy-regex v0.20.2
+   Compiling itoa v1.0.19
+   Compiling freefall-pycompat v0.3.1 (<repo>/clients/brain/pycompat)
+   Compiling syn v3.0.10
+   Compiling serde v1.0.230
+   Compiling serde_derive v1.0.230
+   Compiling freefall-lines v0.3.1 (<repo>/clients/brain/lines)
+   Compiling regex v1.13.2
+   Compiling freefall-gate v0.3.1 (<repo>/clients/brain/gate)
+    Finished `release` profile [optimized] target(s) in 18.64s
+     Running tests/backtracking.rs (.git/rust-build/release/deps/backtracking-f106dd0a7a64c521)
+
+running 4 tests
+test load_does_not_fail_a_linear_search ... ok
+test no_adversarial_repeat_reaches_the_backtrack_limit ... ok
+test the_growth_check_still_catches_a_quadratic_search ... ok
+test every_deny_pattern_stays_linear_on_adversarial_repeats has been running for over 60 seconds
+test every_deny_pattern_stays_linear_on_adversarial_repeats ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 80.64s
+
+Exit status: 0

@@ -1,0 +1,3 @@
+$ git diff --check 9c899c04a16f013cac4e5ec325580dcf4c4253e4 -- clients/core/src/privacy.rs && cargo fmt --manifest-path clients/Cargo.toml --all -- --check
+
+Exit status: 0
