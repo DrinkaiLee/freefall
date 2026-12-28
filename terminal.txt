@@ -1,0 +1,20 @@
+Freefall # 1888   |   Terminal recording   |   macOS
+$ bash repro.sh
+Freefall #1888 | Local file mirror | Temporary install directory
+macOS 27.3 / Apple M5 / Python 3.12.13
+curl 8.14.1
+Missing file (plain) | exit 37 | output file no | curl: (37)
+Missing file (retry) | exit 0 | output file no | curl: (37)
+pytest selector: invalid_checksum or empty_download or missing_release
+
+main | base 9c899c0 | install.sh blob c8c4de673549
+Empty AppImage with matching digest | installer exit 0
+Prior installation preserved: False
+FFFFF                                                                    [100%]
+5 failed, 19 deselected in 0.89s
+
+pr | base 9c899c0 | install.sh blob 95e7e8256052
+Empty AppImage with matching digest | installer exit 1
+Prior installation preserved: True
+.....                                                                    [100%]
+5 passed, 19 deselected in 0.74s

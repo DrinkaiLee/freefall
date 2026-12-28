@@ -1,0 +1,15 @@
+Python 3.12.13
+pytest 9.2.0
+curl 8.14.1
+ShellCheck 0.12.0
+sh -n docs/install.sh passed
+shellcheck -s sh docs/install.sh passed
+shellcheck -s bash repro.sh passed
+git diff --check passed
+ruff 0.17.6
+All checks passed!
+1 file already formatted
+.......................s                                                 [100%]
+=========================== short test summary info ============================
+SKIPPED [1] tests/test_install_script.py:364: rendered copy
+23 passed, 1 skipped in 54.05s
